@@ -46,6 +46,7 @@ public struct Feature: RawRepresentable, Hashable, Codable, Sendable, Expressibl
         case .pushNotifications:               self = .pushNotifications
         case .gameCenter:                      self = .gameCenter
         case .inAppPurchase:                   self = .inAppPurchase
+        case .healthKit:                       self = .healthKit
         default:
             return nil
         }
@@ -54,6 +55,7 @@ public struct Feature: RawRepresentable, Hashable, Codable, Sendable, Expressibl
 
 public extension Feature {
     static let appGroups: Feature                       = "APG3427HIY"
+    static let healthKit: Feature                       = "HK421J6T7P"
     static let gameCenter: Feature                      = "gameCenter"
     static let inAppPurchase: Feature                   = "inAppPurchase"
     static let pushNotifications: Feature               = "push"
@@ -77,11 +79,13 @@ public extension Feature {
 
     static let freeFeatures: Set<Feature> = [
         .appGroups,
+        .healthKit,
         .interAppAudio
     ]
 
     static let paidFeatures: Set<Feature> = [
         .appGroups,
+        .healthKit,
         .interAppAudio,
         .gameCenter,
         .inAppPurchase,

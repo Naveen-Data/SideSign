@@ -72,6 +72,7 @@ public extension Entitlement {
 
     static let freeEntitlements: Set<Entitlement> = [
         .appGroups,
+        .healthKit,
         .interAppAudio,
         .getTaskAllow,
         .increasedMemoryLimit,
